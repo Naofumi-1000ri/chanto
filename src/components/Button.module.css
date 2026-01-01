@@ -1,0 +1,22 @@
+.button {
+  display: inline-block;
+  padding: 16px 32px;
+  background-color: #333;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+  text-align: center;
+  width: 100%;
+  max-width: 280px;
+}
+
+.button:hover {
+  background-color: #555;
+}
+
+.button:active {
+  background-color: #222;
+}

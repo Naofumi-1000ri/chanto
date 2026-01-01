@@ -1,0 +1,67 @@
+.section {
+  margin-bottom: 40px;
+  text-align: left;
+}
+
+.question {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.hint {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.option {
+  padding: 14px 16px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.option:hover {
+  border-color: #999;
+}
+
+.option.selected {
+  background: #333;
+  color: #fff;
+  border-color: #333;
+}
+
+.submit {
+  display: inline-block;
+  padding: 16px 32px;
+  background-color: #333;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  width: 100%;
+  max-width: 280px;
+  margin-top: 16px;
+}
+
+.submit:hover {
+  background-color: #555;
+}
+
+.submit:active {
+  background-color: #222;
+}
